@@ -1,0 +1,12 @@
+<h1>支出一覧</h1>
+
+<%= link_to "新規作成", new_expense_path %>
+
+<ul>
+  <% @expenses.each do |expense| %>
+    <li>
+      <%= expense.title %> - <%= expense.amount %>円
+    </li>
+    <% end %>
+</ul>
+    
